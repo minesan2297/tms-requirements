@@ -46,7 +46,7 @@
 
 ### Liên kết nhanh
 
-- **Kanban Board:** [TMS — Requirement Tracker](https://github.com/minesan2297/tms-requirements/projects) *(sẽ cập nhật URL Project cụ thể sau Bước 6)*
+- **Kanban Board:** [TMS — Requirement Tracker](https://github.com/users/minesan2297/projects/1)
 - **Issue Templates:** [Tạo Issue mới](https://github.com/minesan2297/tms-requirements/issues/new/choose)
 - **Traceability Matrix (Wiki):** [Traceability Matrix](https://github.com/minesan2297/tms-requirements/wiki/Traceability)
 - **Danh sách Milestones:** [Milestones](https://github.com/minesan2297/tms-requirements/milestones)

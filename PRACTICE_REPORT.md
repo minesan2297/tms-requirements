@@ -1,4 +1,4 @@
-# Báo cáo thực hành 5.3 — Quản lý yêu cầu với GitHub Issues & Projects (Dự án TMS)
+# Thực hành 5.3 — Quản lý yêu cầu với GitHub Issues & Projects (Dự án TMS)
 
 > **Môn học:** Phân tích và Quản lý Yêu cầu (AMS331) — ICTU  
 > **Vai trò thực hiện:** RE Lead kiêm DevOps Engineer  
@@ -95,10 +95,30 @@ Tổng số issue trên board **TMS — Requirement Tracker**: **9 / 9 issues**
 
 ---
 
-## 6. VIỆC CẦN TÔI LÀM THỦ CÔNG
+## 6. Ảnh minh họa kết quả thực hành
 
-1. **Chụp ảnh màn hình để nộp bài (phần Tự kiểm tra 5.3):**
-   - Mở [TMS — Requirement Tracker](https://github.com/users/minesan2297/projects/1) → nhấn `Ctrl + -` vài lần để thấy trọn **6 cột** (`Backlog` → `Done`) rồi chụp lại.
-   - Mở [Project Workflows](https://github.com/users/minesan2297/projects/1/workflows) → chụp danh sách các workflow đang bật + chi tiết `Auto-add to project` và `Item closed` (không cần chụp 2 workflow mặc định chấm đỏ không dùng: `Auto-close issue`, `Pull request linked to issue`).
-   - Chụp thêm log run [`50434579984`](https://github.com/minesan2297/tms-requirements/actions/runs/50434579984) (`Auto-label`) và [`50434675972`](https://github.com/minesan2297/tms-requirements/actions/runs/50434675972) (`Check Traceability` bắt lỗi `UC #11`) làm bằng chứng nâng cao cho câu **Tự kiểm tra số 3**.
-2. *(Tùy chọn)* **Bật GitHub Discussions** trong Settings của repository (`Features` → tích chọn `Discussions`) để liên kết *Câu hỏi về quy trình RE* trong `.github/ISSUE_TEMPLATE/config.yml` hoạt động.
+### 1. Kanban Board 6 cột (Project Public)
+![Kanban Board 6 cột](screenshots/01-kanban-board.png)
+
+### 2. Project Workflows — `Auto-add to project`
+![Auto-add to project](screenshots/02-project-workflows.png)
+
+### 3. Wiki — Traceability Matrix
+![Traceability Matrix](screenshots/03-wiki-traceability.png)
+
+### 4. GitHub Actions — Tất cả workflow runs
+![GitHub Actions runs](screenshots/04-github-actions.png)
+
+### 5. Danh sách Issues (8 open, `#8` đã gỡ `in-progress`)
+![Issues List](screenshots/05-issues-list.png)
+
+### 6. Log `Check Traceability` phát hiện UC thiếu `FEAT ID:` (`UC #11`)
+![Check Traceability gap log](screenshots/06-check-traceability-gap-log.png)
+
+### 7. Project Workflows — `Item closed → Done`
+![Item closed workflow](screenshots/07-workflow-item-closed.png)
+
+### 8. Project Workflows — `Pull request merged → In Review`
+![Pull request merged workflow](screenshots/08-workflow-pr-merged.png)
+
+> *(Tất cả 8/8 mục thực hành đã hoàn tất. Tùy chọn: có thể bật GitHub Discussions trong Settings của repository nếu muốn sử dụng liên kết Discussions trong `.github/ISSUE_TEMPLATE/config.yml`.)*

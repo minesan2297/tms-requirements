@@ -51,3 +51,5 @@
 - **Traceability Matrix (Wiki):** [Traceability Matrix](https://github.com/minesan2297/tms-requirements/wiki/Traceability)
 - **Danh sách Milestones:** [Milestones](https://github.com/minesan2297/tms-requirements/milestones)
 - **Danh sách Labels:** [Labels](https://github.com/minesan2297/tms-requirements/labels)
+- **Tổng hợp kết quả thực hành 5.3:** [PRACTICE_REPORT.md](PRACTICE_REPORT.md)
+- **Ảnh minh họa kết quả:** [screenshots/](screenshots/)

@@ -11,13 +11,15 @@
 | Thành phần | URL |
 |------------|-----|
 | **Repository (Public)** | https://github.com/minesan2297/tms-requirements |
-| **Kanban Board (GitHub Project v2)** | https://github.com/users/minesan2297/projects/1 |
+| **Kanban Board (GitHub Project v2 — Public)** | https://github.com/users/minesan2297/projects/1 |
 | **Project Workflows (Built-in Automation)** | https://github.com/users/minesan2297/projects/1/workflows |
 | **Wiki — Traceability Matrix** | https://github.com/minesan2297/tms-requirements/wiki/Traceability |
 | **Wiki — Home** | https://github.com/minesan2297/tms-requirements/wiki |
 | **Issue Templates** | https://github.com/minesan2297/tms-requirements/issues/new/choose |
 | **Pull Request Demo (`Closes #3`)** | https://github.com/minesan2297/tms-requirements/pull/10 |
-| **GitHub Actions — Check Traceability (Run PASSED)** | https://github.com/minesan2297/tms-requirements/actions/runs/50432303534 |
+| **GitHub Actions — Check Traceability (PASS: 3/3 UC hợp lệ)** | https://github.com/minesan2297/tms-requirements/actions/runs/50432303534 |
+| **GitHub Actions — Auto-label new issues (Test `#11` PASSED)** | https://github.com/minesan2297/tms-requirements/actions/runs/50434579984 |
+| **GitHub Actions — Check Traceability (Test bắt lỗi thiếu `FEAT ID:`)** | https://github.com/minesan2297/tms-requirements/actions/runs/50434675972 |
 
 ---
 
@@ -32,7 +34,7 @@
 | **FEAT-01** | [#5](https://github.com/minesan2297/tms-requirements/issues/5) | FEAT | `[FEAT-01] Đăng ký môn học trực tuyến` | Phase 1 — MVP | `feature`, `NEED-01`, `P0-Critical`, `ready-for-dev` | OPEN | Specified |
 | **FEAT-02** | [#6](https://github.com/minesan2297/tms-requirements/issues/6) | FEAT | `[FEAT-02] Xếp thời khóa biểu tự động` | Phase 1 — MVP | `feature`, `NEED-01`, `P1-High`, `needs-analysis` | OPEN | In Analysis |
 | **FEAT-04** | [#7](https://github.com/minesan2297/tms-requirements/issues/7) | FEAT | `[FEAT-04] Quản lý danh mục môn học` | Phase 1 — MVP | `feature`, `NEED-01`, `P0-Critical`, `ready-for-dev` | OPEN | Specified |
-| **NEED-01** | [#8](https://github.com/minesan2297/tms-requirements/issues/8) | NEED | `[NEED-01] Tự động hóa đăng ký môn học` | Phase 1 — MVP | `feature`, `NEED-01`, `P0-Critical`, `in-progress` | OPEN | Backlog |
+| **NEED-01** | [#8](https://github.com/minesan2297/tms-requirements/issues/8) | NEED | `[NEED-01] Tự động hóa đăng ký môn học` | Phase 1 — MVP | `feature`, `NEED-01`, `P0-Critical` | OPEN | Backlog |
 | **NEED-02** | [#9](https://github.com/minesan2297/tms-requirements/issues/9) | NEED | `[NEED-02] Minh bạch thông tin đào tạo` | Phase 2 — Enhanced | `feature`, `NEED-02`, `P1-High`, `needs-analysis` | OPEN | In Analysis |
 
 ---
@@ -64,9 +66,9 @@ Tổng số issue trên board **TMS — Requirement Tracker**: **9 / 9 issues**
 | 3 | 3 Milestones cho 3 phase của TMS | ✅ | `Phase 1 — MVP` (2027-04-30), `Phase 2 — Enhanced` (2027-08-31), `Phase 3 — Advanced` (2027-12-31) |
 | 4 | ≥ 8 Issues (2 NEED, 3 FEAT, 3 UC) + 1 SUPL | ✅ | **9 issues** (`#1`–`#9`): 2 NEED, 3 FEAT, 3 UC, 1 SUPL đúng template |
 | 5 | Project Kanban 6 cột, mọi issue đã vào board | ✅ | **TMS — Requirement Tracker** (`projects/1`), View 1 layout **Board**, 6 cột đúng thứ tự, **9/9 issues** trên board |
-| 6 | Built-in Automation (`auto-add use-case`, `closed → Done`, ...) | ✅ | Đã bật: Auto-add (`is:issue label:use-case`), Item added → `Backlog`, Item closed → `Done`, PR merged → `In Review`, Item reopened → `In Analysis` |
-| 7 | Traceability (task list ở FEAT, mention FEAT ở UC, PR demo, Wiki) | ✅ | `FEAT-01 (#5)` & `NEED-01 (#8)` có Task List; 3/3 UC có `FEAT ID: FEAT-01`; PR #10 (`Closes #3`) merged & đóng `#3`; Wiki [`Traceability`](https://github.com/minesan2297/tms-requirements/wiki/Traceability) đã xuất bản |
-| 8 | Workflow `Check Traceability` chạy thành công | ✅ | 3 workflows active (`label-issue.yml`, `auto-close-issue.yml`, `check-traceability.yml`); run [`50432303534`](https://github.com/minesan2297/tms-requirements/actions/runs/50432303534) kết quả `success` (`Tổng số UC kiểm tra: 3`, `✅ TẤT CẢ 3 UC đều đã liên kết với FEAT!`) |
+| 6 | Built-in Automation (`auto-add use-case`, `closed → Done`, ...) | ✅ | Đã bật: Auto-add (`is:issue label:use-case` — đã kiểm chứng thực tế khi tạo `#11` tự vào board), Item added → `Backlog`, Item closed → `Done`, PR merged → `In Review`, Item reopened → `In Analysis` |
+| 7 | Traceability (task list ở FEAT, mention FEAT ở UC, PR demo, Wiki) | ✅ | `FEAT-01 (#5)` & `NEED-01 (#8)` có Task List; 3/3 UC có `FEAT ID: FEAT-01`; PR #10 (`Closes #3`) merged & đóng `#3`; Wiki [`Traceability`](https://github.com/minesan2297/tms-requirements/wiki/Traceability) đã chuẩn hóa cột `Sprint` |
+| 8 | Workflow `Check Traceability` & `Auto-label` chạy thành công | ✅ | `Check Traceability` pass 3/3 UC ([`50432303534`](https://github.com/minesan2297/tms-requirements/actions/runs/50432303534)); `Auto-label new issues` tự gắn `needs-analysis` cho `#11` ([`50434579984`](https://github.com/minesan2297/tms-requirements/actions/runs/50434579984)); `Check Traceability` bắt đúng GAP thiếu `FEAT ID:` ở `UC #11` ([`50434675972`](https://github.com/minesan2297/tms-requirements/actions/runs/50434675972)). Issue tạm `#11` đã được xóa sạch sau kiểm thử. |
 
 ---
 
@@ -85,13 +87,18 @@ Tổng số issue trên board **TMS — Requirement Tracker**: **9 / 9 issues**
    - *Biểu hiện:* Git xuất progress ra stderr khiến PowerShell đánh dấu `NativeCommandError` dù push thành công.
    - *Xử lý:* Xác nhận bằng `gh workflow list` và `git log`/remote commit hash.
 
+5. **Chỉnh sửa & kiểm thử hoàn thiện sau rà soát:**
+   - Gỡ label `in-progress` khỏi issue `#8` (`NEED-01`) để nhất quán với cột `Backlog`.
+   - Chuyển Project `#1` sang **Public** (`gh project edit 1 --visibility PUBLIC`).
+   - Kiểm thử end-to-end bằng issue tạm `#11` (`use-case`, cố tình bỏ `FEAT ID:`): xác nhận cả **Auto-add to project**, **Auto-label new issues** (run `50434579984`), và **Check Traceability** bắt lỗi GAP (run `50434675972`). Lưu ý lần đầu `#11` có ghi chữ `"FEAT ID:"` trong câu chú thích nên regex khớp trúng — đã xóa chuỗi đó và chạy lại để có log bằng chứng chính xác trước khi xóa hẳn `#11`.
+   - Chuẩn hóa định dạng cột `Sprint` trên Wiki `Traceability` (`Sprint 0/1/2 (Phase ...)`).
+
 ---
 
 ## 6. VIỆC CẦN TÔI LÀM THỦ CÔNG
 
 1. **Chụp ảnh màn hình để nộp bài (phần Tự kiểm tra 5.3):**
-   - Mở [TMS — Requirement Tracker](https://github.com/users/minesan2297/projects/1) → chụp màn hình **Kanban Board 6 cột** (thấy đủ 9 issues).
-   - Mở [Project Workflows](https://github.com/users/minesan2297/projects/1/workflows) → chụp màn hình các rule **Built-in Automation** đang bật (`On`).
-   - Mở [Traceability Matrix (Wiki)](https://github.com/minesan2297/tms-requirements/wiki/Traceability) và [Check Traceability Run #50432303534](https://github.com/minesan2297/tms-requirements/actions/runs/50432303534) để chụp minh chứng bổ sung (nếu giảng viên yêu cầu).
-2. *(Khuyến nghị)* **Chuyển Project `TMS — Requirement Tracker` sang Public** nếu muốn giảng viên/bạn học xem được Kanban Board: vào Project → **Settings** → **Visibility** → chọn **Public**.
-3. *(Tùy chọn)* **Bật GitHub Discussions** trong Settings của repository (`Features` → tích chọn `Discussions`) để liên kết *Câu hỏi về quy trình RE* trong `.github/ISSUE_TEMPLATE/config.yml` hoạt động (hiện mặc định GitHub tắt Discussions cho repo mới).
+   - Mở [TMS — Requirement Tracker](https://github.com/users/minesan2297/projects/1) → nhấn `Ctrl + -` vài lần để thấy trọn **6 cột** (`Backlog` → `Done`) rồi chụp lại.
+   - Mở [Project Workflows](https://github.com/users/minesan2297/projects/1/workflows) → chụp danh sách các workflow đang bật + chi tiết `Auto-add to project` và `Item closed` (không cần chụp 2 workflow mặc định chấm đỏ không dùng: `Auto-close issue`, `Pull request linked to issue`).
+   - Chụp thêm log run [`50434579984`](https://github.com/minesan2297/tms-requirements/actions/runs/50434579984) (`Auto-label`) và [`50434675972`](https://github.com/minesan2297/tms-requirements/actions/runs/50434675972) (`Check Traceability` bắt lỗi `UC #11`) làm bằng chứng nâng cao cho câu **Tự kiểm tra số 3**.
+2. *(Tùy chọn)* **Bật GitHub Discussions** trong Settings của repository (`Features` → tích chọn `Discussions`) để liên kết *Câu hỏi về quy trình RE* trong `.github/ISSUE_TEMPLATE/config.yml` hoạt động.
